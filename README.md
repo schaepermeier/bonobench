@@ -38,18 +38,22 @@ python -m unittest discover -s tests
 If you find this package useful, please consider citing our [ACM TELO publication](https://doi.org/10.1145/3795775):
 
 ```bibtex
-@article{10.1145/3795775,
+@article{schaepermeier2026bonobench,
     author = {Sch{\"a}permeier, Lennart and Kerschke, Pascal},
-    title = {BONO-Bench: A Comprehensive Test Suite for Bi-objective Numerical Optimization with Traceable Pareto Sets},
+    title = {BONO-Bench: A Comprehensive Test Suite for Bi-Objective Numerical Optimization with Traceable Pareto Sets},
     year = {2026},
+    issue_date = {September 2026},
     publisher = {Association for Computing Machinery},
     address = {New York, NY, USA},
+    volume = {6},
+    number = {3},
     issn = {2688-299X},
     url = {https://doi.org/10.1145/3795775},
     doi = {10.1145/3795775},
-    note = {Just Accepted},
     journal = {ACM Trans. Evol. Learn. Optim.},
-    month = feb,
+    month = sep,
+    articleno = {21},
+    numpages = {30},
     keywords = {Multi-objective Optimization, Benchmarking, Performance Assessment, Pareto-optimal}
 }
 ```
