@@ -21,7 +21,8 @@ dependencies = [
   "numpy>=2.4.0",
   "sortedcontainers>=2.4.0",
   "matplotlib>=3.10.8",
-  "moocore>=0.1.10"
+  "moocore>=0.1.10",
+  "pandas>=3.0.6",
 ]
 
 [project.urls]
